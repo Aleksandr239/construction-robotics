@@ -12,3 +12,10 @@ The wall comes from Revit. The script reads the brick meshes in the open stage a
 5. Press Play and allow Python scripting. Press Pause to stop.
 
 The wall must be separate meshes of about 20 x 10 x 8 cm, one straight wall, pallet on the opposite side of the robot, same origin as the Revit model. Bricks past the arm's reach stay on the pallet.
+
+
+## Three robots
+
+`brick_lay_multi.py` lays the same Revit wall with three Franka arms.
+On Play, each brick goes to the nearest arm. An upper brick waits until the course below is in place.
+The planner does not avoid collisions between the arms.
